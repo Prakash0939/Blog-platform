@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6;
+  --color-secondary: #10b981;
+  --color-dark: #0f172a;
+  --color-dark-card: #1e293b;
+  --color-light: #f8fafc;
+}
+
+body {
+  @apply bg-light text-dark dark:bg-dark dark:text-light transition-colors duration-300;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-lg dark:bg-black/20 dark:border-white/10;
+}
